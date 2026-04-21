@@ -26,6 +26,19 @@ I designed and built the complete production backend, including architecture dec
 
 ---
 
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td><img src="buzzmap-1.jpeg" alt="BuzzMap Screenshot 1" width="100%"/></td>
+    <td><img src="buzzmap-2.jpeg" alt="BuzzMap Screenshot 2" width="100%"/></td>
+  </tr>
+  <tr>
+    <td><img src="buzzmap-3.jpeg" alt="BuzzMap Screenshot 3" width="100%"/></td>
+    <td><img src="buzzmap-4.jpeg" alt="BuzzMap Screenshot 4" width="100%"/></td>
+  </tr>
+</table>
+
 ## Key Problems I Solved
 
 ### ⚡ Real-Time Event Feeds
